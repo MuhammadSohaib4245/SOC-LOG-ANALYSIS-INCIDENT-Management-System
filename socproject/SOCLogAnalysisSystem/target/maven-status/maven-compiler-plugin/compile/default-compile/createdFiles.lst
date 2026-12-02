@@ -1,0 +1,8 @@
+com\soc\model\SecurityLog.class
+com\soc\model\InvestigationNote.class
+com\soc\model\Incident.class
+com\soc\dao\UserDAO.class
+com\soc\Main.class
+com\soc\model\User.class
+com\soc\config\DBConnection.class
+com\soc\model\Alert.class
